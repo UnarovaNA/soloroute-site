@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://unarovana.github.io/soloroute-site/sitemap.xml
+Sitemap: https://soloroute.ru/sitemap.xml
